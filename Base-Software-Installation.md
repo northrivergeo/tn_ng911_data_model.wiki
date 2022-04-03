@@ -25,7 +25,6 @@ The Geospatial Data Abstraction Library, or "GDAL" is a command line utility whi
 This [Mothergeo](https://mothergeo-py.readthedocs.io/en/latest/development/how-to/gdal-ubuntu-pkg.html) link has some good information on installing GDAL on Linux. 
 
 
-
 ### Installing PostgreSQL / PostGIS
 
 
