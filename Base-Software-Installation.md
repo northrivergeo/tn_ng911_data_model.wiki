@@ -32,10 +32,3 @@ This [Mothergeo](https://mothergeo-py.readthedocs.io/en/latest/development/how-t
 
 
 
-## Database Setup
-
-### Schema Setup
-
-### Database Table Setup
-
-### Trigger Function Setup
